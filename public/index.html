@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Appointment System API</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        h1 { color: #2c3e50; }
+        h2 { margin-top: 30px; }
+        code { background: #f4f4f4; padding: 5px; display: block; }
+    </style>
+</head>
+<body>
+
+<h1>Hospital Appointment System – API Documentation</h1>
+
+<p>This backend system is built using a microservices architecture with:</p>
+<ul>
+    <li>Doctor Service</li>
+    <li>Patient Service</li>
+    <li>Appointment Service</li>
+    <li>Nginx API Gateway</li>
+</ul>
+
+<h2>Base URL</h2>
+<code>http://localhost:8080</code>
+
+<h2>Doctor Endpoints</h2>
+<code>GET /doctors</code>
+<code>GET /doctors/:id</code>
+
+<h2>Patient Endpoints</h2>
+<code>GET /patients</code>
+<code>GET /patients/:id</code>
+
+<h2>Appointment Endpoints</h2>
+<code>POST /appointments</code>
+<code>GET /appointments</code>
+<code>GET /appointments/:id</code>
+
+<h2>Sample Appointment Request</h2>
+<code>
+POST /appointments<br>
+{<br>
+&nbsp;&nbsp;"doctorId": 1,<br>
+&nbsp;&nbsp;"patientId": 1,<br>
+&nbsp;&nbsp;"date": "2026-03-05"<br>
+}
+</code>
+
+<h2>Architecture Overview</h2>
+<p>The system uses Docker Compose for orchestration and Nginx as an API Gateway. Services communicate internally using REST over a Docker bridge network.</p>
+
+</body>
+</html>
